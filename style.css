@@ -115,6 +115,7 @@ img,video{display:block;max-width:100%}
 .cardMeta h3{font-family:var(--display);font-weight:400;font-size:clamp(26px,2.2vw,36px);text-transform:uppercase;line-height:1}
 .cardMeta .sub{display:block;margin-top:8px;font-size:14px;color:var(--muted);letter-spacing:.04em}
 .views{display:flex;align-items:center;gap:7px;font-size:14px;font-weight:700;color:#d6d6d6;white-space:nowrap;padding-top:4px}
+.views[hidden]{display:none}
 .views svg{opacity:.8}
 .empty{padding:70px var(--pad);text-align:center;font-family:var(--display);font-size:clamp(28px,3vw,44px);text-transform:uppercase;color:var(--muted)}
 
