@@ -6,6 +6,7 @@
    ========================================================= */
 const WORKS = [
   { id: "sakura-guardian",     title: { en: "Sakura Guardian", ja: "桜の守り人", id: "Penjaga Sakura" },                    category: "realistic", type: "t.real",      year: 2026, duration: "1:15", src: "./videos/sakura-guardian.mp4",     poster: "./videos/sakura-guardian.jpg",     hero: true },
+  { id: "kai",                 title: { en: "Kai", ja: "カイ", id: "Kai" },                                             category: "anime",     type: "t.film",      year: 2026, duration: "1:05", src: "./videos/kai.mp4",                 poster: "./videos/kai.jpg",                 hero: true },
   { id: "3-hunters",           title: { en: "3 Hunters", ja: "3人のハンター", id: "3 Pemburu" },                            category: "anime",     type: "t.film",      year: 2026, duration: "2:07", src: "./videos/3-hunters.mp4",           poster: "./videos/3-hunters.jpg",           hero: true },
   { id: "until-the-next-life", title: { en: "Until the Next Life", ja: "来世まで", id: "Sampai Kehidupan Berikutnya" },   category: "realistic", type: "t.real",      year: 2026, duration: "3:57", src: "./videos/until-the-next-life.mp4", poster: "./videos/until-the-next-life.jpg", hero: false },
   { id: "keep-the-light-on",   title: { en: "Keep the Light On", ja: "灯りをともして", id: "Biarkan Lampu Tetap Menyala" }, category: "anime",     type: "t.film",      year: 2026, duration: "3:02", src: "./videos/keep-the-light-on.mp4",   poster: "./videos/keep-the-light-on.jpg",   hero: false },
