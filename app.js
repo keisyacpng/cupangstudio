@@ -26,7 +26,7 @@ const PARTNERS = ["PixVerse", "WaveSpeed AI", "CapCut", "AZ8", "MiniMax"];
 const I18N = {
   en: {
     "nav.works": "Works", "nav.about": "About", "nav.services": "Services", partners: "Creative partner", "nav.contact": "Contact",
-    "hero.role": "AI Film Maker · Anime & Realistic Films · Indonesia", "hero.cta": "View all works", "hero.now": "Now playing",
+    "hero.role": "AI Film Maker · Anime & Realistic Films · UGC / Ads", "hero.cta": "View all works", "hero.now": "Now playing",
     "works.title": "Works", "works.all": "All", "works.anime": "Anime", "works.realistic": "Realistic",
     "works.ads": "UGC / Ads", "empty.realistic": "Realistic films coming soon", "empty.ads": "UGC & ads coming soon", "empty.anime": "Anime films coming soon", "views": "views",
     "cat.anime": "Anime", "cat.realistic": "Realistic",
@@ -44,7 +44,7 @@ const I18N = {
   },
   ja: {
     "nav.works": "作品", "nav.about": "プロフィール", "nav.services": "サービス", partners: "クリエイティブパートナー", "nav.contact": "お問い合わせ",
-    "hero.role": "AI映像クリエイター · アニメ＆リアル映像 · インドネシア", "hero.cta": "すべての作品を見る", "hero.now": "再生中",
+    "hero.role": "AI映像クリエイター · アニメ＆リアル映像 · UGC・広告", "hero.cta": "すべての作品を見る", "hero.now": "再生中",
     "works.title": "作品", "works.all": "すべて", "works.anime": "アニメ", "works.realistic": "リアル",
     "works.ads": "UGC・広告", "empty.realistic": "リアル系作品は近日公開", "empty.ads": "UGC・広告作品は近日公開", "empty.anime": "アニメ作品は近日公開", "views": "回視聴",
     "cat.anime": "アニメ", "cat.realistic": "リアル",
@@ -62,7 +62,7 @@ const I18N = {
   },
   id: {
     "nav.works": "Karya", "nav.about": "Tentang", "nav.services": "Layanan", partners: "Mitra kreatif", "nav.contact": "Kontak",
-    "hero.role": "Pembuat Film AI · Film Anime & Realistis · Indonesia", "hero.cta": "Lihat semua karya", "hero.now": "Sedang diputar",
+    "hero.role": "Pembuat Film AI · Film Anime & Realistis · UGC / Iklan", "hero.cta": "Lihat semua karya", "hero.now": "Sedang diputar",
     "works.title": "Karya", "works.all": "Semua", "works.anime": "Anime", "works.realistic": "Realistis",
     "works.ads": "UGC / Iklan", "empty.realistic": "Film realistis segera hadir", "empty.ads": "UGC & iklan segera hadir", "empty.anime": "Film anime segera hadir", "views": "kali ditonton",
     "cat.anime": "Anime", "cat.realistic": "Realistis",
